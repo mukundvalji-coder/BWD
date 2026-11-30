@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Feed</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f2f2f2;
+            color: #222;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #1877f2;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #1877f2;
+        }
+
+        /* Main container */
+        .container {
+            width: 650px;
+            margin: 30px auto;
+        }
+
+        /* Platform title */
+        .platform-title {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Post */
+        .post {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* User information */
+        .user {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .profile {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: #1877f2;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 12px;
+        }
+
+        .user-info h3 {
+            font-size: 16px;
+        }
+
+        .user-info p {
+            color: #777;
+            font-size: 13px;
+            margin-top: 3px;
+        }
+
+        /* Post text */
+        .post-text {
+            padding: 0 15px 15px;
+            line-height: 1.5;
+        }
+
+        /* Post image */
+        .post-image {
+            width: 100%;
+            height: 330px;
+            object-fit: cover;
+        }
+
+        /* Buttons */
+        .actions {
+            display: flex;
+            justify-content: space-around;
+            padding: 12px;
+            border-top: 1px solid #eee;
+        }
+
+        .actions button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+            color: #555;
+        }
+
+        .actions button:hover {
+            color: #1877f2;
+        }
+
+        /* Instagram style */
+        .instagram .platform-title {
+            color: #e1306c;
+        }
+
+        .instagram .profile {
+            background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+        }
+
+        /* Facebook style */
+        .facebook .platform-title {
+            color: #1877f2;
+        }
+
+        /* X style */
+        .x .platform-title {
+            color: #000;
+        }
+
+        .x .profile {
+            background: #000;
+        }
+
+        /* LinkedIn style */
+        .linkedin .platform-title {
+            color: #0a66c2;
+        }
+
+        .linkedin .profile {
+            background: #0a66c2;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            .container {
+                width: 95%;
+            }
+
+            header {
+                padding: 0 15px;
+            }
+
+            nav a {
+                margin: 0 5px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">SocialFeed</div>
+
+        <nav>
+            <a href="#instagram">Instagram</a>
+            <a href="#facebook">Facebook</a>
+            <a href="#x">X</a>
+            <a href="#linkedin">LinkedIn</a>
+        </nav>
+    </header>
+
+
+    <div class="container">
+
+        <!-- Instagram -->
+        <section class="instagram" id="instagram">
+
+            <div class="platform-title">
+                📷 Instagram Feed
+            </div>
+
+            <div class="post">
+
+                <div class="user">
+                    <div class="profile">HU</div>
+
+                    <div class="user-info">
+                        <h3>Hitarth Upadhyay</h3>
+                        <p>@hitarth • 2 hours ago</p>
+                    </div>
+                </div>
+
+                <div class="post-text">
+                    Beautiful day! 🌅 Enjoying the moment and creating
+                    new memories. #Instagram #Life
+                </div>
+
+                <img class="post-image"
+                     src=https://www.bweducation.com/article/marwadi-university-to-host-vibrant-gujarat-regional-conference-586259
+                     alt="Instagram Post">
+
+                <div class="actions">
+                    <button>❤️ Like</button>
+                    <button>💬 Comment</button>
+                    <button>📤 Share</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Facebook -->
+        <section class="facebook" id="facebook">
+
+            <div class="platform-title">
+                👍 Facebook Feed
+            </div>
+
+            <div class="post">
+
+                <div class="user">
+                    <div class="profile">MU</div>
+
+                    <div class="user-info">
+                        <h3>Marwadi University</h3>
+                        <p>Today at 10:30 AM</p>
+                    </div>
+                </div>
+
+                <div class="post-text">
+                    🎓 Learning today creates opportunities for tomorrow.
+                    Keep learning and keep growing!
+                </div>
+
+                <img class="post-image"
+                     src=https://www.bweducation.com/article/marwadi-university-to-host-vibrant-gujarat-regional-conference-586259
+                     alt="Facebook Post">
+
+                <div class="actions">
+                    <button>👍 Like</button>
+                    <button>💬 Comment</button>
+                    <button>↗ Share</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- X -->
+        <section class="x" id="x">
+
+            <div class="platform-title">
+                𝕏 X Feed
+            </div>
+
+            <div class="post">
+
+                <div class="user">
+                    <div class="profile">X</div>
+
+                    <div class="user-info">
+                        <h3>Tech Updates</h3>
+                        <p>@techupdates • 1 hour ago</p>
+                    </div>
+                </div>
+
+                <div class="post-text">
+                    🚀 Technology is changing the way we learn,
+                    work and communicate. #Technology #AI
+                </div>
+
+                <div class="actions">
+                    <button>💬 Reply</button>
+                    <button>🔁 Repost</button>
+                    <button>❤️ Like</button>
+                    <button>📤 Share</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LinkedIn -->
+        <section class="linkedin" id="linkedin">
+
+            <div class="platform-title">
+                💼 LinkedIn Feed
+            </div>
+
+            <div class="post">
+
+                <div class="user">
+                    <div class="profile">AI</div>
+
+                    <div class="user-info">
+                        <h3>AI Technology</h3>
+                        <p>Technology Company • 3 hours ago</p>
+                    </div>
+                </div>
+
+                <div class="post-text">
+                    💡 Artificial Intelligence is opening new career
+                    opportunities for students and professionals.
+
+                    <br><br>
+
+                    Keep learning new skills and building projects.
+                    Your next opportunity could be closer than you think!
+                </div>
+
+                <img class="post-image"
+                     src="https://picsum.photos/650/330?random=3"
+                     alt="LinkedIn Post">
+
+                <div class="actions">
+                    <button>👍 Like</button>
+                    <button>💬 Comment</button>
+                    <button>🔁 Repost</button>
+                    <button>📤 Send</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
